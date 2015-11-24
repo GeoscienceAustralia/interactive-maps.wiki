@@ -62,7 +62,7 @@ The Australian_Topography_2014_ARCGIS layer is defined in the master-layer-list.
 
 ### Master tool list
 
-The master layer list is used in the same way as the master layer list except this is used for tools.
+The master tool list is used in the same way as the master layer list.
 
 ```
 {
@@ -83,3 +83,4 @@ The master layer list is used in the same way as the master layer list except th
 **id** - unique identifier for the tool  
 **toolPanelUrl** -   
 **toolToggleUrl** -   
+**config** - inside the config object is where we define the specific parameters for that tool
