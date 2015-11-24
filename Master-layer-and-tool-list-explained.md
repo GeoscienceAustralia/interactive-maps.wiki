@@ -2,7 +2,7 @@
 
 The concept behind creating master lists reduces the duplication of having to define layers and tools in very single configuration file. For example if a service URL has changed you only need to update it in one place and not in every single configuration file. 
 
-### Master Layer List
+### Master layer list
 
 The master layer list uses the concept of a slug to uniquely identify a layer to be used in the configuration file. In our example in earthquakeshazards.json we had 2 layers defined using the slugs Australian_Topography_2014_ARCGIS and Earthquake_Hazards.
 
@@ -59,3 +59,27 @@ The Australian_Topography_2014_ARCGIS layer is defined in the master-layer-list.
 **queryLayers** - layers you wish to query inside the service  
 **opacity** - opacity of the layer, range of 0 to 1    
 **layerTiemout** - timeout period in seconds    
+
+### Master tool list
+
+The master layer list is used in the same way as the master layer list except this is used for tools.
+
+```
+{
+    "tools": [
+        {
+            "id": "addLayer",
+            "toolPanelUrl": "resources/partial/addLayerPanel.html",
+            "toolToggleUrl": "resources/partial/addLayerToggle.html",
+            "config": {
+                "titleText": "Add interactive map layers",
+				"panelHeading": "Add interactive map layers"
+            }
+        }
+     ]
+}
+```
+
+**id** - unique identifier for the tool  
+**toolPanelUrl** -   
+**toolToggleUrl** -   
