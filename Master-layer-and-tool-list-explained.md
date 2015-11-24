@@ -4,7 +4,7 @@ The concept behind creating master lists reduces the duplication of having to de
 
 ### Master layer list
 
-The master layer list uses the concept of a slug to uniquely identify a layer to be used in the configuration file. This is to support the master layer list to be accessible via a web service in the future using [Semantic URLs](https://en.wikipedia.org/wiki/Semantic_URL). In our example in earthquakeshazards.json we had 2 layers defined using the slugs Australian_Topography_2014_ARCGIS and Earthquake_Hazards.
+The master layer list uses the concept of a slug to uniquely identify a layer to be used in the configuration file. This is to support the master layer list to be accessible via a web service in the future using [Semantic URLs](https://en.wikipedia.org/wiki/Semantic_URL#Slug). In our example in earthquakeshazards.json we had 2 layers defined using the slugs Australian_Topography_2014_ARCGIS and Earthquake_Hazards.
 
 ```
    "layerMaps": [
@@ -46,7 +46,7 @@ The Australian_Topography_2014_ARCGIS layer is defined in the master-layer-list.
         }
 ```
 
-**slug** - Friendly unique identifier for the layer  
+**slug** - [Friendly unique identifier](https://en.wikipedia.org/wiki/Semantic_URL#Slug) for the layer  
 **mapType** - type of layer ArcGISCache, XYZTileCache, WMS..   
 **visibility** - boolean true or false, if the layer is visible by default always true for the master list  
 **name** - name of the layer for display purposes  
