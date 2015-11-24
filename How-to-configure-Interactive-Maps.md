@@ -74,9 +74,9 @@ header Config
 maps - list of maps to be displayed  
 **title** - title which will appear under the below defined preview image  
 **tags** - this can be used to group categories together, the tags are defined below  
-**id** - unique id for the map
+**id** - unique id for the map  
 **previewImageUrl** - url to the preview image  
-**previewDescription** - description which appears under the title 
+**previewDescription** - description which appears under the title   
  
 tags - list of tags to be displayed  
 **id** - unique id which matches to the tags element in the above Maps object  
