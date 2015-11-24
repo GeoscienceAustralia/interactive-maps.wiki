@@ -130,7 +130,7 @@ Sample config app.json
 }
 ```
 
-The above app.json will generate the following homepage
+The above app.json will generate the following page
 
 ![](https://github.com/GeoscienceAustralia/interactive-maps/blob/master/docs/imgs/config_example_hazards.png)
 
@@ -286,3 +286,7 @@ seacrh
     }
 }
 ```
+
+The above configuration will generate the following map
+
+![](https://github.com/GeoscienceAustralia/interactive-maps/blob/master/docs/imgs/interactive_maps_earthquakes_hazards.png)
