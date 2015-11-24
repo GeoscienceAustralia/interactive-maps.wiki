@@ -81,6 +81,6 @@ The master tool list is used in the same way as the master layer list.
 ```
 
 **id** - unique identifier for the tool  
-**toolPanelUrl** -   
-**toolToggleUrl** -   
+**toolPanelUrl** - URL for the html for the panel on the right for this tool  
+**toolToggleUrl** - URL for the html for this tool, implements the gaAddLayerToggle directive 
 **config** - inside the config object is where we define the specific parameters for that tool
