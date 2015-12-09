@@ -2,7 +2,7 @@ The following steps were performed using IntelliJ, these can easily be replicate
 
 ### Step 1
 
-1.0 Clone the git repository, for this example I have cloned it to the directory C:\Developer\interactive-maps-workspace\interactive-maps. 
+1.0 Clone the git repository, for this example I have cloned it to the directory C:\Developer\interactive-maps-workspace\interactive-maps.   
 1.1 Open the project in ItelliJ.
 
 ### Step 2
