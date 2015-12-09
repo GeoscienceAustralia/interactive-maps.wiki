@@ -1,5 +1,10 @@
 The following steps were performed using IntelliJ, these can easily be replicated in another IDE.
 
+You must have the following installed on your machine
+* Java 1.6+
+* Maven 3.0+
+* NodeJS https://nodejs.org/en/
+
 ### Step 1
 
 1.0 Clone the git repository, for this example I have cloned it to the directory C:\Developer\interactive-maps-workspace\interactive-maps.   
