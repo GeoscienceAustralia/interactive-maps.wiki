@@ -30,10 +30,10 @@ You should see a bower_components directory created in the root directory.
 
 4.0 In IntelliJ from the file menu select "Run" --> "Edit Configurations"   
 4.1 Click on the green plus sign, click on Node.js
-4.2 Enter a name for your config, e.g. Node
-4.3 In the Configuration tab click on the box to select a file next to "Javascript file:", and select "server.js" from the root of your interactive-maps directory.
-4.4 Click on the Browser/Live Edit tab
-4.5 Select the browser you wish to use and in the text box enter "http://localhost:3000/interactive-maps/index.html#/"
+4.2 Enter a name for your config, e.g. Node  
+4.3 In the Configuration tab click on the box to select a file next to "Javascript file:", and select "server.js" from the root of your interactive-maps directory  
+4.4 Click on the Browser/Live Edit tab  
+4.5 Select the browser you wish to use and in the text box enter "http://localhost:3000/interactive-maps/index.html#/"  
 4.6 Click on Apply then Ok  
 4.7 Click the Play sign and the Node server will start and the application will launch in your browser  
 
